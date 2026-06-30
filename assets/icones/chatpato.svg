@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="210.0mm" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 841.995 595.35" width="297.0mm" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Camada-1">
+<path d="M212.201 203.641C212.201 178.935 232.229 158.907 256.935 158.907L518.238 158.907C542.944 158.907 562.972 178.935 562.972 203.641L562.972 350.239C562.972 374.945 542.944 394.973 518.238 394.973L256.935 394.973C232.229 394.973 212.201 374.945 212.201 350.239L212.201 203.641Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="#000000" stroke-linecap="butt" stroke-linejoin="round" stroke-opacity="0" stroke-width="1"/>
+<path d="M212.388 291.92L209.76 474.762L354.319 304.412" fill="#000000" fill-rule="nonzero" opacity="1" stroke="#000000" stroke-linecap="butt" stroke-linejoin="round" stroke-opacity="0" stroke-width="1"/>
+<text fill="#ffffff" font-family="Helvetica-BoldOblique" font-size="94.664" opacity="1" stroke="none" text-anchor="start" transform="matrix(1 0 0 1 219.335 232.001)" x="0" y="0">
+<tspan textLength="320.924" x="0" y="87.0927"><![CDATA[Quack!]]></tspan>
+</text>
+</g>
+</svg>
