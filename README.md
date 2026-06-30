@@ -222,7 +222,7 @@ duckhat
 | --- | --- | --- |
 | **Miguel de Castilho Gengo** | Lider, Back-end e Banco de dados | [@Gengo250](https://github.com/Gengo250) |
 | **Luccas Gomes Zibordi** | Front-end | [@LuccasZibordi](https://github.com/LuccasZibordi) |
-| **Guilherme B. Mascaretti** | Documentacao | [@GuiMasca](https://github.com/GuiMasca) |
+| **Guilherme B. Mascaretti** | Documentação | [@GuiMasca](https://github.com/GuiMasca) |
 | **Bruno Vinicius Selingardi** | Front-end | [@brunoselingardi](https://github.com/brunoselingardi) |
 | **Joao Vitor Bombo Guimaraes** | Banco de dados | [@JoaoVitorBomboGuimaraes](https://github.com/JoaoVitorBomboGuimaraes) |
 
